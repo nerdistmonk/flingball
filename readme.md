@@ -42,3 +42,9 @@ make
 - **Left-Click:** Build a wall in the active room from your cursor position.
 - **Right-Click / Spacebar:** Toggle wall orientation between Horizontal and Vertical.
 - **F2:** Start a new game.
+
+## Licensing and Credit
+
+Released under GPL2, designed by R.Shaklfrd (nerdistmonk), with programming by Google Gemini and Claude.
+
+This is not a Microsoft product, and this project is not associated with the Microsoft Corporation.
